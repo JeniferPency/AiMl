@@ -1,0 +1,11 @@
+Vehicle_Count,Signal_Time,Road_Block,Traffic_Status
+24,8,1,High
+58,3,1,High
+69,3,0,Medium
+36,1,0,Low
+57,3,0,Medium
+80,5,1,High
+15,1,0,Low
+45,2,0,Medium
+72,6,1,High
+20,1,0,Low
